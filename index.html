@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wallet</title>
+<meta name="description" content="Rupee money manager. Your data stays on your phone.">
+<meta name="theme-color" content="#F3F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D12" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Wallet">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="view" aria-live="polite"></main>
+<div id="fab-slot"></div>
+
+<nav id="tabs" aria-label="Main">
+  <button type="button" data-a="tab" data-t="home" aria-label="Home"><span data-icon="house"></span>Home</button>
+  <button type="button" data-a="tab" data-t="accounts" aria-label="Accounts"><span data-icon="card"></span>Accounts</button>
+  <button type="button" data-a="tab" data-t="stats" aria-label="Stats"><span data-icon="stats"></span>Stats</button>
+  <button type="button" data-a="tab" data-t="more" aria-label="More"><span data-icon="menu"></span>More</button>
+</nav>
+
+<div id="sheet-root" hidden>
+  <div class="backdrop" data-a="sheet-close"></div>
+  <section class="sheet" role="dialog" aria-modal="true" id="sheet"></section>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="restore-file" accept="application/json,.json" hidden>
+
+<noscript>Wallet needs JavaScript turned on in Safari.</noscript>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
